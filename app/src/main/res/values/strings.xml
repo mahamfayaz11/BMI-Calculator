@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">CanineSensePro</string>
+
+    <!-- 🔥 Firebase Google Sign-In -->
+    <string name="default_web_client_id">
+       1:498165076578:android:884dce3cd388d65050773b
+    </string>
+</resources>

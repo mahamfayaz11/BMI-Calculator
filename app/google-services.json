@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "498165076578",
+    "project_id": "caninesensepro",
+    "storage_bucket": "caninesensepro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498165076578:android:884dce3cd388d65050773b",
+        "android_client_info": {
+          "package_name": "com.example.caninesensepro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "498165076578-92kgn0qmtmf4o1kp75bg3sjlv0k6fmge.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAvOtSv84c79U4Msl57ui-BX2fju8iN-k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "498165076578-92kgn0qmtmf4o1kp75bg3sjlv0k6fmge.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
